@@ -1,10 +1,31 @@
 [
   {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Blog",
+    "objectID": "services.html",
+    "href": "services.html",
+    "title": "Coaching & Facilitation",
     "section": "",
-    "text": "Post With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\n\n\nSep 18, 2022\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\n\n\nSep 15, 2022\n\n\nTristan O’Malley\n\n\n\n\n\n\n\n\n\n\n\n\nScale TransformX 2021\n\n\n\nconferences\n\n\n\n\nNotes & Highlights from Scale TransformX\n\n\n\n\n\n\nOct 11, 2021\n\n\n\n\n\n\n\n\n\n\n\n\nFastpages Notebook Blog Post\n\n\n\njupyter\n\n\n\n\nA tutorial of fastpages for Jupyter notebooks.\n\n\n\n\n\n\nFeb 20, 2020\n\n\n\n\n\n\n\n\n\n\n\n\nAn Example Markdown Post\n\n\n\nmarkdown\n\n\n\n\nA minimal example of using markdown with fastpages.\n\n\n\n\n\n\nJan 14, 2020\n\n\n\n\n\nNo matching items"
+    "text": "Alongside my research work at Spotify, I coach individuals and facilitate groups."
+  },
+  {
+    "objectID": "services.html#facilitation",
+    "href": "services.html#facilitation",
+    "title": "Coaching & Facilitation",
+    "section": "Facilitation",
+    "text": "Facilitation\nI design and hold spaces where people can connect as whole humans. I believe connection is the work itself, not the warm-up before it. I also run structured sessions for teams:\n\nGroup decision-making\nStrategy\nOpen space / unconference events\nRetrospectives"
+  },
+  {
+    "objectID": "services.html#coaching",
+    "href": "services.html#coaching",
+    "title": "Coaching & Facilitation",
+    "section": "Coaching",
+    "text": "Coaching\nI work one-on-one with people who feel stuck, whether in their work, their relationships, or a hard season of life."
+  },
+  {
+    "objectID": "services.html#get-in-touch",
+    "href": "services.html#get-in-touch",
+    "title": "Coaching & Facilitation",
+    "section": "Get in touch",
+    "text": "Get in touch\nIf you’re curious, send me a note and I’ll get back to you."
   },
   {
     "objectID": "posts/post-with-code/index.html",
@@ -14,74 +35,39 @@
     "text": "This is a post with executable code."
   },
   {
-    "objectID": "posts/welcome/index.html",
-    "href": "posts/welcome/index.html",
-    "title": "Welcome To My Blog",
+    "objectID": "posts/2021-10-11-scale-transform-x.html",
+    "href": "posts/2021-10-11-scale-transform-x.html",
+    "title": "Scale TransformX 2021",
     "section": "",
-    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+    "text": "This past week, I attended (virtually) Scale TransformX, my second.\n\nTalks"
   },
   {
-    "objectID": "posts/2020-01-14-test-markdown-post.html",
-    "href": "posts/2020-01-14-test-markdown-post.html",
-    "title": "An Example Markdown Post",
+    "objectID": "generate.html",
+    "href": "generate.html",
+    "title": "An intentional space for human creativity",
     "section": "",
-    "text": "Jekyll requires blog post files to be named according to the following format:\nYEAR-MONTH-DAY-filename.md\nWhere YEAR is a four-digit number, MONTH and DAY are both two-digit numbers, and filename is whatever file name you choose, to remind yourself what this post is about. .md is the file extension for markdown files.\nThe first line of the file should start with a single hash character, then a space, then your title. This is how you create a “level 1 heading” in markdown. Then you can create level 2, 3, etc headings as you wish but repeating the hash character, such as you see in the line ## File names above.\n\n\n\nYou can use italics, bold, code font text, and create links. Here’s a footnote 1. Here’s a horizontal rule:\n\n\n\n\nHere’s a list:\n\nitem 1\nitem 2\n\nAnd a numbered list:\n\nitem 1\nitem 2\n\n\n\n\n\nThis is a quotation\n\n{% include alert.html text=“You can include alert boxes” %}\n…and…\n{% include info.html text=“You can include info boxes” %}\n\n\n\n\n\n\n\nYou can format text and code per usual\nGeneral preformatted text:\n# Do a thing\ndo_thing()\nPython code and output:\n# Prints '2'\nprint(1+1)\n2\nFormatting text as shell commands:\necho \"hello world\"\n./some_script.sh --option \"value\"\nwget https://example.com/cat_photo1.png\nFormatting text as YAML:\nkey: value\n- another_key: \"another value\"\n\n\n\n\n\n\nColumn 1\nColumn 2\n\n\n\n\nA thing\nAnother thing\n\n\n\n\n\n\n{% twitter https://twitter.com/jakevdp/status/1204765621767901185?s=20 %}"
+    "text": "A gathering for doing · Prototype · Facilitated by Christopher Jacoby\n\n\n\n\nCome as you are.\n\n\n\n\nI’ve had countless conversations that go something like:\n\nI used to play piano. It felt good, but I don’t have time for that now.\n\nI find myself surprised at how good it feels to just draw with my kid, even though (or perhaps because?) I have no idea what I’m doing.\nMy hypothesis: basic human creativity—creating with no agenda—feels good for everyone, and most people don’t get enough of it. All of us have a creative spark that needs to be fulfilled as a human being. A need to create, to generate. The act of generating feels fundamentally good. When we are not generating, it feels like something is missing.\nSome people are able to find moments in their lives where they can do this kind of thing. But for most people, that’s really hard.\nMost people have touched, and remember, a moment from their childhood of painting, drawing, writing, making music that felt really good, but that they don’t feel like they have access to anymore.\nIt feels like there’s always something in the way from doing that thing.\n\n\n\nI’m prototyping this now, and I’d love to know if it speaks to you.\n\n\n\nAn intentional space for human connection & creativity, with the accountability from your peers for simply showing up.\nYou don’t have to know how to do anything ahead of time. Show up, and be curious, open.\n\n\n\nHuman beings, who can make the 2-hour commitment to show up.\n\n\nAs long as they are able to participate more or less independently. We’re not your babysitters, but we do want to build a community where kids participate too.\nTheir adults shouldn’t need to give them constant attention. They should be able to create independently, on their own, with us.\n\n\n\n\nThere should be a quiet place and a noisy place. You can be in either, or move between them.\n\n\n\nCould be writing of any kind (ideally by hand), drawing, painting, fiber arts, music.\nConstrained by:\n\nTaking care of our host / venue. We can’t get paint on the tables / floor.\nDisruption of other participants. Probably not a good place to practice your tuba.\n\n\nWriting Drawing Painting Fiber arts Music\n\n\n\n\nThis is not a place for your AI projects. There are other places for that, not here.\n\n\n\nLet me know you’re interested"
   },
   {
-    "objectID": "posts/2020-01-14-test-markdown-post.html#basic-setup",
-    "href": "posts/2020-01-14-test-markdown-post.html#basic-setup",
-    "title": "An Example Markdown Post",
+    "objectID": "generate.html#an-experimental-gathering-for-creativity-connection",
+    "href": "generate.html#an-experimental-gathering-for-creativity-connection",
+    "title": "An intentional space for human creativity",
     "section": "",
-    "text": "Jekyll requires blog post files to be named according to the following format:\nYEAR-MONTH-DAY-filename.md\nWhere YEAR is a four-digit number, MONTH and DAY are both two-digit numbers, and filename is whatever file name you choose, to remind yourself what this post is about. .md is the file extension for markdown files.\nThe first line of the file should start with a single hash character, then a space, then your title. This is how you create a “level 1 heading” in markdown. Then you can create level 2, 3, etc headings as you wish but repeating the hash character, such as you see in the line ## File names above."
+    "text": "I’m prototyping this now, and I’d love to know if it speaks to you."
   },
   {
-    "objectID": "posts/2020-01-14-test-markdown-post.html#basic-formatting",
-    "href": "posts/2020-01-14-test-markdown-post.html#basic-formatting",
-    "title": "An Example Markdown Post",
+    "objectID": "generate.html#the-space",
+    "href": "generate.html#the-space",
+    "title": "An intentional space for human creativity",
     "section": "",
-    "text": "You can use italics, bold, code font text, and create links. Here’s a footnote 1. Here’s a horizontal rule:"
+    "text": "An intentional space for human connection & creativity, with the accountability from your peers for simply showing up.\nYou don’t have to know how to do anything ahead of time. Show up, and be curious, open.\n\n\n\nHuman beings, who can make the 2-hour commitment to show up.\n\n\nAs long as they are able to participate more or less independently. We’re not your babysitters, but we do want to build a community where kids participate too.\nTheir adults shouldn’t need to give them constant attention. They should be able to create independently, on their own, with us.\n\n\n\n\nThere should be a quiet place and a noisy place. You can be in either, or move between them.\n\n\n\nCould be writing of any kind (ideally by hand), drawing, painting, fiber arts, music.\nConstrained by:\n\nTaking care of our host / venue. We can’t get paint on the tables / floor.\nDisruption of other participants. Probably not a good place to practice your tuba.\n\n\nWriting Drawing Painting Fiber arts Music\n\n\n\n\nThis is not a place for your AI projects. There are other places for that, not here.\n\n\n\nLet me know you’re interested"
   },
   {
-    "objectID": "posts/2020-01-14-test-markdown-post.html#lists",
-    "href": "posts/2020-01-14-test-markdown-post.html#lists",
-    "title": "An Example Markdown Post",
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
     "section": "",
-    "text": "Here’s a list:\n\nitem 1\nitem 2\n\nAnd a numbered list:\n\nitem 1\nitem 2"
-  },
-  {
-    "objectID": "posts/2020-01-14-test-markdown-post.html#boxes-and-stuff",
-    "href": "posts/2020-01-14-test-markdown-post.html#boxes-and-stuff",
-    "title": "An Example Markdown Post",
-    "section": "",
-    "text": "This is a quotation\n\n{% include alert.html text=“You can include alert boxes” %}\n…and…\n{% include info.html text=“You can include info boxes” %}"
-  },
-  {
-    "objectID": "posts/2020-01-14-test-markdown-post.html#code",
-    "href": "posts/2020-01-14-test-markdown-post.html#code",
-    "title": "An Example Markdown Post",
-    "section": "",
-    "text": "You can format text and code per usual\nGeneral preformatted text:\n# Do a thing\ndo_thing()\nPython code and output:\n# Prints '2'\nprint(1+1)\n2\nFormatting text as shell commands:\necho \"hello world\"\n./some_script.sh --option \"value\"\nwget https://example.com/cat_photo1.png\nFormatting text as YAML:\nkey: value\n- another_key: \"another value\""
-  },
-  {
-    "objectID": "posts/2020-01-14-test-markdown-post.html#tables",
-    "href": "posts/2020-01-14-test-markdown-post.html#tables",
-    "title": "An Example Markdown Post",
-    "section": "",
-    "text": "Column 1\nColumn 2\n\n\n\n\nA thing\nAnother thing"
-  },
-  {
-    "objectID": "posts/2020-01-14-test-markdown-post.html#tweetcards",
-    "href": "posts/2020-01-14-test-markdown-post.html#tweetcards",
-    "title": "An Example Markdown Post",
-    "section": "",
-    "text": "{% twitter https://twitter.com/jakevdp/status/1204765621767901185?s=20 %}"
-  },
-  {
-    "objectID": "posts/2020-01-14-test-markdown-post.html#footnotes",
-    "href": "posts/2020-01-14-test-markdown-post.html#footnotes",
-    "title": "An Example Markdown Post",
-    "section": "Footnotes",
-    "text": "Footnotes\n\n\nThis is the footnote.↩︎"
+    "text": "Post With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\n\n\nSep 18, 2022\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\n\n\nSep 15, 2022\n\n\nTristan O’Malley\n\n\n\n\n\n\n\n\n\n\n\n\nScale TransformX 2021\n\n\n\nconferences\n\n\n\n\nNotes & Highlights from Scale TransformX\n\n\n\n\n\n\nOct 11, 2021\n\n\n\n\n\n\n\n\n\n\n\n\nFastpages Notebook Blog Post\n\n\n\njupyter\n\n\n\n\nA tutorial of fastpages for Jupyter notebooks.\n\n\n\n\n\n\nFeb 20, 2020\n\n\n\n\n\n\n\n\n\n\n\n\nAn Example Markdown Post\n\n\n\nmarkdown\n\n\n\n\nA minimal example of using markdown with fastpages.\n\n\n\n\n\n\nJan 14, 2020\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "about.html",
@@ -89,6 +75,13 @@
     "title": "About",
     "section": "",
     "text": "I am a Senior Research Engineer at Spotify, a musician, hobbyist baker, and coffee enthusiast.\nI’m interested in:\n\nDeep Learning on Audio Signals (especially singing & the human voice)\nHow to craft the context for high performing research teams / organizations.\nFacilitating experiences that connect each other as whole humans."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Christopher Jacoby",
+    "section": "",
+    "text": "I am a Senior Research Engineer at Spotify at the Artist First AI Music Lab. I am also available for one-on-one coaching and group facilitation.\nLately, I’m curious about:\n\nDeep Learning on Audio Signals (especially singing & the human voice)\nCrafting the context for high performing research teams / organizations.\nFacilitating experiences that connect us as whole humans.\nTransformational Coaching.\n\nIf you’d like to connect or chat about any of these, please reach out!"
   },
   {
     "objectID": "posts/2020-02-20-test.html",
@@ -168,17 +161,73 @@
     "text": "Footnotes\nYou can have footnotes in notebooks, however the syntax is different compared to markdown documents. This guide provides more detail about this syntax, which looks like this:\n{% raw %}For example, here is a footnote {% fn 1 %}.\nAnd another {% fn 2 %}\n{{ 'This is the footnote.' | fndetail: 1 }}\n{{ 'This is the other footnote. You can even have a [link](www.github.com)!' | fndetail: 2 }}{% endraw %}\nFor example, here is a footnote {% fn 1 %}.\nAnd another {% fn 2 %}\n{{ ‘This is the footnote.’ | fndetail: 1 }} {{ ‘This is the other footnote. You can even have a link!’ | fndetail: 2 }}"
   },
   {
-    "objectID": "posts/2021-10-11-scale-transform-x.html",
-    "href": "posts/2021-10-11-scale-transform-x.html",
-    "title": "Scale TransformX 2021",
+    "objectID": "posts/2020-01-14-test-markdown-post.html",
+    "href": "posts/2020-01-14-test-markdown-post.html",
+    "title": "An Example Markdown Post",
     "section": "",
-    "text": "This past week, I attended (virtually) Scale TransformX, my second.\n\nTalks"
+    "text": "Jekyll requires blog post files to be named according to the following format:\nYEAR-MONTH-DAY-filename.md\nWhere YEAR is a four-digit number, MONTH and DAY are both two-digit numbers, and filename is whatever file name you choose, to remind yourself what this post is about. .md is the file extension for markdown files.\nThe first line of the file should start with a single hash character, then a space, then your title. This is how you create a “level 1 heading” in markdown. Then you can create level 2, 3, etc headings as you wish but repeating the hash character, such as you see in the line ## File names above.\n\n\n\nYou can use italics, bold, code font text, and create links. Here’s a footnote 1. Here’s a horizontal rule:\n\n\n\n\nHere’s a list:\n\nitem 1\nitem 2\n\nAnd a numbered list:\n\nitem 1\nitem 2\n\n\n\n\n\nThis is a quotation\n\n{% include alert.html text=“You can include alert boxes” %}\n…and…\n{% include info.html text=“You can include info boxes” %}\n\n\n\n\n\n\n\nYou can format text and code per usual\nGeneral preformatted text:\n# Do a thing\ndo_thing()\nPython code and output:\n# Prints '2'\nprint(1+1)\n2\nFormatting text as shell commands:\necho \"hello world\"\n./some_script.sh --option \"value\"\nwget https://example.com/cat_photo1.png\nFormatting text as YAML:\nkey: value\n- another_key: \"another value\"\n\n\n\n\n\n\nColumn 1\nColumn 2\n\n\n\n\nA thing\nAnother thing\n\n\n\n\n\n\n{% twitter https://twitter.com/jakevdp/status/1204765621767901185?s=20 %}"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Christopher Jacoby",
+    "objectID": "posts/2020-01-14-test-markdown-post.html#basic-setup",
+    "href": "posts/2020-01-14-test-markdown-post.html#basic-setup",
+    "title": "An Example Markdown Post",
     "section": "",
-    "text": "I am a Senior Research Engineer at Spotify at the Artist First AI Music Lab. I am also available for one-on-one coaching and group facilitation.\nLately, I’m curious about:\n\nDeep Learning on Audio Signals (especially singing & the human voice)\nCrafting the context for high performing research teams / organizations.\nFacilitating experiences that connect us as whole humans.\nTransformational Coaching.\n\nIf you’d like to connect or chat about any of these, please reach out!"
+    "text": "Jekyll requires blog post files to be named according to the following format:\nYEAR-MONTH-DAY-filename.md\nWhere YEAR is a four-digit number, MONTH and DAY are both two-digit numbers, and filename is whatever file name you choose, to remind yourself what this post is about. .md is the file extension for markdown files.\nThe first line of the file should start with a single hash character, then a space, then your title. This is how you create a “level 1 heading” in markdown. Then you can create level 2, 3, etc headings as you wish but repeating the hash character, such as you see in the line ## File names above."
+  },
+  {
+    "objectID": "posts/2020-01-14-test-markdown-post.html#basic-formatting",
+    "href": "posts/2020-01-14-test-markdown-post.html#basic-formatting",
+    "title": "An Example Markdown Post",
+    "section": "",
+    "text": "You can use italics, bold, code font text, and create links. Here’s a footnote 1. Here’s a horizontal rule:"
+  },
+  {
+    "objectID": "posts/2020-01-14-test-markdown-post.html#lists",
+    "href": "posts/2020-01-14-test-markdown-post.html#lists",
+    "title": "An Example Markdown Post",
+    "section": "",
+    "text": "Here’s a list:\n\nitem 1\nitem 2\n\nAnd a numbered list:\n\nitem 1\nitem 2"
+  },
+  {
+    "objectID": "posts/2020-01-14-test-markdown-post.html#boxes-and-stuff",
+    "href": "posts/2020-01-14-test-markdown-post.html#boxes-and-stuff",
+    "title": "An Example Markdown Post",
+    "section": "",
+    "text": "This is a quotation\n\n{% include alert.html text=“You can include alert boxes” %}\n…and…\n{% include info.html text=“You can include info boxes” %}"
+  },
+  {
+    "objectID": "posts/2020-01-14-test-markdown-post.html#code",
+    "href": "posts/2020-01-14-test-markdown-post.html#code",
+    "title": "An Example Markdown Post",
+    "section": "",
+    "text": "You can format text and code per usual\nGeneral preformatted text:\n# Do a thing\ndo_thing()\nPython code and output:\n# Prints '2'\nprint(1+1)\n2\nFormatting text as shell commands:\necho \"hello world\"\n./some_script.sh --option \"value\"\nwget https://example.com/cat_photo1.png\nFormatting text as YAML:\nkey: value\n- another_key: \"another value\""
+  },
+  {
+    "objectID": "posts/2020-01-14-test-markdown-post.html#tables",
+    "href": "posts/2020-01-14-test-markdown-post.html#tables",
+    "title": "An Example Markdown Post",
+    "section": "",
+    "text": "Column 1\nColumn 2\n\n\n\n\nA thing\nAnother thing"
+  },
+  {
+    "objectID": "posts/2020-01-14-test-markdown-post.html#tweetcards",
+    "href": "posts/2020-01-14-test-markdown-post.html#tweetcards",
+    "title": "An Example Markdown Post",
+    "section": "",
+    "text": "{% twitter https://twitter.com/jakevdp/status/1204765621767901185?s=20 %}"
+  },
+  {
+    "objectID": "posts/2020-01-14-test-markdown-post.html#footnotes",
+    "href": "posts/2020-01-14-test-markdown-post.html#footnotes",
+    "title": "An Example Markdown Post",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nThis is the footnote.↩︎"
+  },
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
   }
 ]

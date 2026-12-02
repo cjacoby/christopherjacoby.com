@@ -2,42 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://christopherjacoby.com/services.html</loc>
-    <lastmod>2026-12-01T22:53:53.344Z</lastmod>
-  </url>
-  <url>
-    <loc>https://christopherjacoby.com/posts/post-with-code/index.html</loc>
-    <lastmod>2026-12-01T22:53:53.344Z</lastmod>
-  </url>
-  <url>
-    <loc>https://christopherjacoby.com/posts/2021-10-11-scale-transform-x.html</loc>
-    <lastmod>2026-12-01T22:53:53.343Z</lastmod>
-  </url>
-  <url>
-    <loc>https://christopherjacoby.com/generate.html</loc>
-    <lastmod>2026-12-01T22:53:53.336Z</lastmod>
-  </url>
-  <url>
-    <loc>https://christopherjacoby.com/blog.html</loc>
-    <lastmod>2026-12-01T22:53:53.336Z</lastmod>
-  </url>
-  <url>
-    <loc>https://christopherjacoby.com/about.html</loc>
-    <lastmod>2026-12-01T22:53:53.336Z</lastmod>
+    <lastmod>2026-12-02T05:00:43.152Z</lastmod>
   </url>
   <url>
     <loc>https://christopherjacoby.com/index.html</loc>
-    <lastmod>2026-12-01T22:53:53.336Z</lastmod>
+    <lastmod>2026-12-02T05:00:43.144Z</lastmod>
   </url>
   <url>
-    <loc>https://christopherjacoby.com/posts/2020-02-20-test.html</loc>
-    <lastmod>2026-12-01T22:53:53.343Z</lastmod>
-  </url>
-  <url>
-    <loc>https://christopherjacoby.com/posts/2020-01-14-test-markdown-post.html</loc>
-    <lastmod>2026-12-01T22:53:53.336Z</lastmod>
+    <loc>https://christopherjacoby.com/posts/post-with-code/index.html</loc>
+    <lastmod>2026-12-02T05:00:43.152Z</lastmod>
   </url>
   <url>
     <loc>https://christopherjacoby.com/posts/welcome/index.html</loc>
-    <lastmod>2026-12-01T22:53:53.344Z</lastmod>
+    <lastmod>2026-12-02T05:00:43.152Z</lastmod>
+  </url>
+  <url>
+    <loc>https://christopherjacoby.com/posts/2020-01-14-test-markdown-post.html</loc>
+    <lastmod>2026-12-02T05:00:43.144Z</lastmod>
+  </url>
+  <url>
+    <loc>https://christopherjacoby.com/about.html</loc>
+    <lastmod>2026-12-02T05:00:43.144Z</lastmod>
+  </url>
+  <url>
+    <loc>https://christopherjacoby.com/posts/2020-02-20-test.html</loc>
+    <lastmod>2026-12-02T05:00:43.150Z</lastmod>
+  </url>
+  <url>
+    <loc>https://christopherjacoby.com/posts/2021-10-11-scale-transform-x.html</loc>
+    <lastmod>2026-12-02T05:00:43.151Z</lastmod>
+  </url>
+  <url>
+    <loc>https://christopherjacoby.com/generate.html</loc>
+    <lastmod>2026-12-02T05:00:43.144Z</lastmod>
+  </url>
+  <url>
+    <loc>https://christopherjacoby.com/blog.html</loc>
+    <lastmod>2026-12-02T05:00:43.144Z</lastmod>
   </url>
 </urlset>

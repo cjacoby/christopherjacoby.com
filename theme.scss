@@ -1,0 +1,252 @@
+/*-- scss:defaults --*/
+
+// Christopher Jacoby design system
+// "Sophisticated and thoughtful, but warm and kind."
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap');
+
+// Colour tokens
+$surface-000: #100d0c;
+$surface-100: #1b1715;
+$surface-200: #28211e;
+$line:        #3d332e;
+$ink:         #f4ede5;
+$ink-muted:   #b9aca0;
+$maroon-700:  #7d1f27;
+$maroon-500:  #a8343a;
+$rose-300:    #e79a90;
+$brass-300:   #d4ad74;
+
+// Spacing and radius tokens
+$space-2: 8px;
+$space-4: 16px;
+$space-8: 32px;
+$space-16: 64px;
+$radius-sm: 6px;
+$radius-md: 12px;
+$radius-lg: 28px;
+
+// Bootstrap / Quarto mappings
+$body-bg: $surface-000;
+$body-color: $ink;
+$text-muted: $ink-muted;
+$primary: $maroon-500;
+$secondary: $ink-muted;
+$link-color: $rose-300;
+$link-hover-color: $rose-300;
+$link-decoration: underline;
+$border-color: $line;
+$hr-border-color: $line;
+
+$font-family-sans-serif: "DM Sans", system-ui, -apple-system, sans-serif;
+$headings-font-family: "Fraunces", Georgia, "Times New Roman", serif;
+$font-size-root: 18px;
+$line-height-base: 1.6667;   // 18/30
+$headings-font-weight: 400;
+$headings-color: $ink;
+
+$border-radius: $radius-md;
+$border-radius-sm: $radius-sm;
+$border-radius-lg: $radius-lg;
+
+$code-block-bg: $surface-200;
+$code-color: $ink;
+
+$title-banner-bg: $maroon-700;
+$title-banner-color: $ink;
+
+$footer-bg: $surface-000;
+$footer-fg: $ink-muted;
+
+/*-- scss:rules --*/
+
+// The signature: a thin maroon bar across the top of every page
+body {
+  border-top: 6px solid $maroon-700;
+}
+
+::selection {
+  background: $maroon-700;
+  color: $ink;
+}
+
+// Type scale
+h1, .h1, .quarto-title h1.title {
+  font-family: $headings-font-family;
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 400;
+}
+
+h2, .h2 {
+  font-family: $headings-font-family;
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 500;
+  border-bottom: 0;
+  margin-top: 0;
+  margin-bottom: $space-4;
+}
+
+// Even spacing between sections (Quarto wraps each h2 in a <section>)
+main section.level2 {
+  margin-top: $space-8;
+}
+main section.level2:first-of-type {
+  margin-top: $space-4;
+}
+
+h3, .h3 {
+  font-family: $font-family-sans-serif;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+}
+
+p, li {
+  margin-bottom: $space-4;
+}
+
+li {
+  margin-bottom: $space-2;
+}
+
+small, .small, figcaption, .figure-caption {
+  font-size: 15px;
+  line-height: 24px;
+  color: $ink-muted;
+}
+
+// Links: rose, 1px offset underline that thickens on hover
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  &:hover {
+    text-decoration-thickness: 2px;
+  }
+}
+
+// Focus: 2px rose ring, offset 2px
+:focus-visible {
+  outline: 2px solid $rose-300;
+  outline-offset: 2px;
+  border-radius: $radius-sm;
+}
+
+// Emphasis carries meaning; keep bold out of body text where possible
+em { font-style: italic; }
+
+// Buttons
+.btn-primary {
+  background: $maroon-500;
+  border-color: $maroon-500;
+  color: $ink;
+  border-radius: $radius-md;
+  &:hover, &:focus {
+    background: lighten($maroon-500, 5%);
+    border-color: lighten($maroon-500, 5%);
+    color: $ink;
+  }
+}
+
+.btn-outline-secondary, .btn-secondary {
+  background: transparent;
+  border: 1px solid $ink-muted;
+  color: $ink;
+}
+
+// Images: portraits and large images get the soft rounded frame
+.column-margin img,
+.quarto-about-solana .about-image,
+.quarto-about-jolla .about-image,
+.quarto-about-trestles .about-image,
+.quarto-about-marquee .about-image,
+.quarto-about-broadside .about-image {
+  border-radius: $radius-lg;
+}
+
+// About page links
+div[class^="quarto-about"] .about-links .about-link,
+.about-links .about-link {
+  color: $ink;
+  border: 1px solid $ink-muted;
+  border-radius: $radius-md;
+  &:hover {
+    color: $ink;
+    background: $surface-100;
+  }
+}
+
+// Code
+code {
+  background: $surface-200;
+  color: $ink;
+  border-radius: $radius-sm;
+  padding: 0.1em 0.35em;
+}
+
+pre code, div.sourceCode code {
+  background: transparent;
+  padding: 0;
+}
+
+div.sourceCode {
+  background: $surface-200;
+  border: 0;
+  border-radius: $radius-md;
+}
+
+// Dividers: hairlines, not shadows
+hr {
+  border-color: $line;
+  opacity: 1;
+}
+
+blockquote {
+  border-left: 2px solid $brass-300;
+  color: $ink;
+  padding-left: $space-4;
+}
+
+// Title banner (used on the blog listing and posts)
+.quarto-title-banner {
+  background: $maroon-700;
+  color: $ink;
+  h1.title {
+    font-weight: 400;
+  }
+}
+
+#title-block-header.quarto-title-block.default .quarto-title .title {
+  font-weight: 400;
+}
+
+.quarto-title .quarto-categories .quarto-category {
+  border-color: rgba($ink, 0.6);
+  color: $ink;
+  border-radius: $radius-sm;
+}
+
+// Blog listing
+.quarto-listing .listing-title a,
+.quarto-post .listing-title {
+  color: $ink;
+}
+
+.quarto-listing .listing-date,
+.quarto-post .listing-date,
+.quarto-post .listing-reading-time,
+.listing-description {
+  color: $ink-muted;
+}
+
+.quarto-post {
+  border-bottom: 1px solid $line;
+  .thumbnail-image, img {
+    border-radius: $radius-md;
+  }
+}
+
+.listing-categories .listing-category {
+  border-radius: $radius-sm;
+}

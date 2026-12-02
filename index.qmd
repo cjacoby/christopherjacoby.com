@@ -3,7 +3,7 @@ title: "Christopher Jacoby"
 ---
 
 ::: {.column-margin}
-![](20210507-PORTRAIT.jpg){style="border-radius: 10%"}
+![](20210507-PORTRAIT.jpg)
 :::
 
 I am a Senior Research Engineer at Spotify at the [Artist First AI Music Lab](https://newsroom.spotify.com/2025-10-16/artist-first-ai-music-spotify-collaboration/).
